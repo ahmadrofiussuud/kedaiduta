@@ -3,12 +3,21 @@ import Link from 'next/link';
 
 export default function Hero() {
     return (
-        <section className="relative min-h-screen flex items-center justify-center pt-24 pb-12 overflow-hidden bg-brand-black">
-            {/* Background with abstract minimalist elements */}
-            <div className="absolute inset-0 z-0 opacity-40">
-                <div className="absolute top-1/4 -left-20 w-72 h-72 bg-brand-amber rounded-full blur-[120px]" />
-                <div className="absolute bottom-1/4 -right-20 w-96 h-96 bg-brand-white/10 rounded-full blur-[120px]" />
-                <div className="absolute inset-0 bg-[url('/noise.png')] opacity-20 mix-blend-overlay"></div>
+        <section className="relative min-h-screen flex items-center justify-center pt-32 pb-16 overflow-hidden bg-brand-black">
+            {/* Background with video and minimalist elements */}
+            <div className="absolute inset-0 z-0">
+                <video
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    className="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-luminosity"
+                >
+                    <source src="/videos/hero-video.mp4" type="video/mp4" />
+                </video>
+                <div className="absolute inset-0 bg-brand-black/50"></div>
+                <div className="absolute top-1/4 -left-20 w-72 h-72 bg-brand-amber rounded-full blur-[120px] opacity-40" />
+                <div className="absolute bottom-1/4 -right-20 w-96 h-96 bg-brand-white/10 rounded-full blur-[120px] opacity-40" />
             </div>
 
             <div className="container-custom relative z-10 flex flex-col items-center text-center">

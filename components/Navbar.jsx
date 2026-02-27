@@ -28,7 +28,8 @@ export default function Navbar() {
         <nav className={`fixed w-full z-50 transition-all duration-300 ${isScrolled ? 'bg-white/90 backdrop-blur-md shadow-sm py-4' : 'bg-transparent py-6'}`}>
             <div className="container-custom flex justify-between items-center">
                 {/* Logo */}
-                <Link href="/" className="text-2xl font-bold tracking-tight text-brand-black">
+                <Link href="/" className="flex items-center gap-3 text-xl font-bold tracking-tight text-brand-black">
+                    <img src="/images/logo-transparent.png" alt="Kedai Duta Logo" className="h-[44px] w-auto object-contain" />
                     {siteData.brandDetails.name}
                 </Link>
 
