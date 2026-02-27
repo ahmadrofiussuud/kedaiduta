@@ -45,7 +45,7 @@ export const siteData = {
         ],
         whatsappDisplay: "082142179454",
         whatsappLink: "https://wa.me/6282142179454?text=adek%20opik%20yg%20paling%20ganteng%20mau%20di%20tf%20berapa%3F",
-        instagram: "https://www.instagram.com/kedaiduta/",
+        instagram: "https://www.instagram.com/cafeduta_/",
         mapsLink: "https://share.google/J2Ka5wiXfiuYe4olj",
         mapsEmbedUrl: "https://maps.google.com/maps?q=Jl.%20Raya%20Ketapang,%20Mandirejo,%20Ketapang%20Bar.,%20Kec.%20Ketapang,%20Kabupaten%20Sampang,%20Jawa%20Timur%2069261&t=&z=15&ie=UTF8&iwloc=&output=embed"
     }
